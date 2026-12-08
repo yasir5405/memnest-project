@@ -1,0 +1,65 @@
+/** Every user-facing API and toast string lives here. Never say "item" to users. */
+export const MESSAGES = {
+  generic: {
+    error: "Something went sideways. Try again in a moment.",
+    invalid: "A few things need another look.",
+    unauthorized: "Please log in to see your nest.",
+    rateLimited: "Easy there. Give it a second and try again.",
+  },
+  auth: {
+    signedUp: "Welcome to your nest.",
+    signedIn: "Welcome back.",
+    signedOut: "Signed out. Your nest is safe.",
+    emailTaken: "An account with this email already exists.",
+    invalidCredentials: "That email and password don't match.",
+    googleFailed: "Google sign-in didn't go through. Try again.",
+    sessionExpired: "Your session ended. Log in again to continue.",
+  },
+  items: {
+    noteSaved: "Note saved to your nest.",
+    linkSaved: "Link saved. We're filing it now.",
+    updated: "Saved.",
+    titleUpdated: "Title updated.",
+    pinned: "Pinned to the top.",
+    unpinned: "Unpinned.",
+    tagsUpdated: "Tags updated.",
+    deleted: "Moved out of your nest.",
+    notFound: "We couldn't find that save.",
+    reprocessing: "Trying again. We're filing it now.",
+    listed: "Here's your nest.",
+    loaded: "Here it is.",
+    empty: "Nothing in your nest yet.",
+    contentOnlyForNotes: "Only notes have editable text.",
+    saveFailed: "Couldn't save that. Try again.",
+  },
+  processing: {
+    enrichFailed: "We couldn't read that page.",
+    unsafeUrl: "That link points somewhere we can't visit.",
+    timeout: "That page took too long to answer.",
+    embedFailed: "We couldn't index this for search yet.",
+  },
+  tags: {
+    listed: "Your tags.",
+    created: "Tag created.",
+    updated: "Tag updated.",
+    deleted: "Tag removed. Your saves stay.",
+    duplicate: "You already have a tag with that name.",
+    notFound: "We couldn't find that tag.",
+  },
+  search: {
+    done: "Here's what turned up.",
+    keywordOnly: "Keyword search (AI off)",
+  },
+  ask: {
+    aiOff: "Ask needs a Gemini API key. Add GEMINI_API_KEY to turn it on.",
+    notFound: "I couldn't find that in your nest.",
+    failed: "Couldn't finish that answer. Try again.",
+  },
+  account: {
+    profileUpdated: "Profile updated.",
+    deleted: "Your nest is gone. Thanks for stopping by.",
+  },
+  status: {
+    ok: "Status loaded.",
+  },
+} as const;
